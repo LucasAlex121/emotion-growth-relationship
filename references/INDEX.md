@@ -1,4 +1,4 @@
-# V2.1 内部路由索引
+# V2.2 内部路由索引
 
 先判断用户真正要完成的任务、当前关系阶段和下一步目标，再匹配语言信号。关键词只用于辅助，不能替代事实与行为证据。默认只选 1 个主模块；只有明确依赖时，增加最多 1 个辅助模块。
 
@@ -119,7 +119,7 @@ graph TD
 - 分手后状态不稳时，`breakup-state-reset` 优先于所有复联和破裂复盘。
 - `reconnection-stage-gates` 负责阶段分类；具体消息、窗口和多轮节奏分别交给对应执行模块。
 - 关系工具涉及高低位但真实选择权不清时，先用 `relationship-position-diagnosis`。
-- 涉及秘密操控、星座分型、真假性分手预测、高敏感标签或确定性技法效果时，读取 [SOURCE_CLAIMS.md](SOURCE_CLAIMS.md)。
+- 需要查找原有资料的观点主题时，读取 [SOURCE_CLAIMS.md](SOURCE_CLAIMS.md)。
 
 ## 无法明确路由时
 
@@ -136,5 +136,10 @@ graph TD
 
 - [共享术语](GLOSSARY.md)
 - [来源地图](SOURCE_MAP.md)
-- [作者主张与证据边界](SOURCE_CLAIMS.md)
+- [来源观点索引](SOURCE_CLAIMS.md)
+- [雨宸资料索引](yuchen/INDEX.md)：按议题检索 5 张能力卡和逐视频观点整理。
+
+### 雨宸资料的补充路由
+
+先按上表选择主模块，再按实际问题补读：择偶条件、所得与付出读 [关系资源与个人选择](yuchen/resources-and-choice.md)；识人和跨情境观察读 [跨情境观察](yuchen/observe-behavior.md)；情绪表达与协商读 [沟通与修复](yuchen/communication-repair.md)；婚育和长期分工读 [长期关系安排](yuchen/longterm-cooperation.md)；主体性和付出读 [自主需求与付出](yuchen/agency-and-giving.md)。需要核对具体观点时，再查分视频整理。
 
